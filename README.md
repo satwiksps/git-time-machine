@@ -3,6 +3,7 @@
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)
 ![Visual Studio Marketplace Version](https://img.shields.io/visual-studio-marketplace/v/satwiksps.git-time-machine)
 ![Visual Studio Marketplace Installs](https://img.shields.io/visual-studio-marketplace/i/satwiksps.git-time-machine)
+![Visual Studio Marketplace Rating](https://img.shields.io/visual-studio-marketplace/r/satwiksps.git-time-machine)
 
 **Git Time Machine is a simple, powerful VS Code extension that allows you to easily create backdated Git commits directly from your editor.**
 
